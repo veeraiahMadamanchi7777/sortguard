@@ -4,6 +4,9 @@ Sorting one spreadsheet column without the rest leaves every value sitting again
 SortGuard compares an earlier and a later CSV of the same table, says which columns look like that
 happened to them, and previews a repair. It is an early prototype.
 
+**Status: it missed its false-alarm goal.** In a test on made-up tables it wrongly flagged 2 of 20 normal
+updates (goal: at most 1 of 20). It caught 18 of 20 damaged tables (goal: at least 18).
+
 [Watch the 56-second explainer](demo/sortguard-demo.mp4).
 
 Python 3.9+ (tested on 3.15 only), standard library only, nothing to install. It runs locally.
